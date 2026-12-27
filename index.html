@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>薩提亞冰山 × 腦科學神經降頻｜NGH 國際催眠師整合認證班｜NEU Hong Kong</title>
+  <meta name="description" content="結合薩提亞冰山溝通與美國 NGH 科學神經降頻技術，100 小時透明混合制訓練（線上預習＋Zoom 帶練＋香港 2 天面對面督導考核＋個案實習）。無玄學、無逼哭、一價透明，學成掌握 60 分鐘穩定自用與助人整合系統。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --canvas: #F7F6F3;
+      --surface: #FFFFFF;
+      --surface-subtle: #FBFBFA;
+      --ink: #191B1D;
+      --ink-body: #2F3437;
+      --ink-muted: #6F6E6A;
+      --border: #E5E3DD;
+      --border-strong: #D2CFC7;
+      --forest: #1E3A34;
+      --forest-hover: #284C44;
+      --gold: #9A7B4F;
+      --pastel-green-bg: #EDF3EC;
+      --pastel-green-fg: #1E3A34;
+      --pastel-blue-bg: #E1F3FE;
+      --pastel-blue-fg: #1F6C9F;
+      --pastel-gold-bg: #FBF3DB;
+      --pastel-gold-fg: #7D5B20;
+      --pastel-red-bg: #FDEBEC;
+      --pastel-red-fg: #9F2F2D;
+      --font-serif: 'Noto Serif TC', 'Songti TC', 'PMingLiU', Georgia, serif;
+      --font-sans: 'Noto Sans TC', 'PingFang HK', 'Microsoft JhengHei', sans-serif;
+      --font-mono: 'JetBrains Mono', Consolas, monospace;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--canvas);
+      color: var(--ink-body);
+      font-family: var(--font-sans);
+      line-height: 1.7;
+      padding-bottom: 84px;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(30, 58, 52, 0.045) 1px, transparent 1px);
+      background-size: 24px 24px;
+      z-index: 0;
+    }
+
+    .topbar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(247, 246, 243, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--forest);
+    }
+
+    .brand-link {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--forest);
+      text-decoration: none;
+      padding: 6px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: 5px;
+      background: var(--surface);
+      transition: background 180ms ease;
+    }
+
+    .brand-link:hover {
+      background: var(--pastel-green-bg);
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 18px 40px;
+    }
+
+    section {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 550ms var(--ease-out), transform 550ms var(--ease-out);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .pill {
+      display: inline-block;
+      max-width: 100%;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--pastel-green-bg);
+      color: var(--pastel-green-fg);
+      border: 1px solid #D5E3D4;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .pill-blue {
+      background: var(--pastel-blue-bg);
+      color: var(--pastel-blue-fg);
+      border-color: #C5E4F7;
+    }
+
+    .pill-gold {
+      background: var(--pastel-gold-bg);
+      color: var(--pastel-gold-fg);
+      border-color: #EBDCBA;
+    }
+
+    .serif {
+      font-family: var(--font-serif);
+      color: var(--ink);
+      letter-spacing: -0.015em;
+    }
+
+    h1 {
+      font-size: clamp(26px, 6vw, 34px);
+      line-height: 1.28;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      font-size: clamp(21px, 4.8vw, 26px);
+      line-height: 1.32;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 17px;
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    p {
+      margin-bottom: 12px;
+      font-size: 15.5px;
+      color: var(--ink-body);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      margin-top: 16px;
+      transition: box-shadow 200ms ease;
+    }
+
+    .card:hover {
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .card-subtle {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin-top: 16px;
+    }
+
+    .card-forest {
+      background: var(--forest);
+      border: 1px solid var(--forest);
+      border-radius: 8px;
+      padding: 24px 20px;
+      color: #FFFFFF;
+      margin-top: 16px;
+    }
+
+    .cta-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    @media (min-width: 560px) {
+      .cta-stack {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--forest);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 13px 22px;
+      border-radius: 5px;
+      transition: background 180ms ease, transform 120ms ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--forest-hover);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 14px;
+      padding: 12px 18px;
+      border: 1px solid var(--border-strong);
+      border-radius: 5px;
+      transition: background 180ms ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-subtle);
+    }
+
+    .micro-note {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 10px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    @media (min-width: 600px) {
+      .grid-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 10px;
+      text-align: center;
+    }
+
+    .stat-val {
+      font-family: var(--font-mono);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    .stat-lbl {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 4px;
+      line-height: 1.35;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      max-width: 100%;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      table-layout: fixed;
+    }
+
+    th {
+      text-align: left;
+      padding: 10px 10px;
+      background: #F4F2EC;
+      color: var(--ink);
+      font-weight: 600;
+      border-bottom: 1px solid var(--border-strong);
+      word-break: break-word;
+    }
+
+    td {
+      padding: 10px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      word-break: break-word;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--forest);
+      color: #FFFFFF;
+      border-radius: 4px;
+      padding: 3px 8px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-top: 12px;
+    }
+
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14.5px;
+      line-height: 1.55;
+    }
+
+    .price-val {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--forest);
+      margin: 8px 0 4px;
+    }
+
+    .price-old {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+
+    /* FAQ Accordion per minimalist-ui */
+    .faq-list {
+      margin-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-btn {
+      width: 100%;
+      background: none;
+      border: none;
+      text-align: left;
+      padding: 16px 2px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      cursor: pointer;
+      font-family: var(--font-sans);
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    .faq-icon {
+      font-family: var(--font-mono);
+      font-size: 18px;
+      font-weight: 400;
+      color: var(--forest);
+      flex-shrink: 0;
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 2px 16px;
+      font-size: 14.5px;
+      color: var(--ink-body);
+      line-height: 1.65;
+    }
+
+    .faq-item.open .faq-panel {
+      display: block;
+    }
+
+    .disclaimer {
+      font-size: 12.5px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin-top: 18px;
+    }
+
+    /* Sticky Bottom Bar for Mobile Conversion */
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border-strong);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    }
+
+    .sticky-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sticky-meta {
+      font-size: 12px;
+      line-height: 1.3;
+      min-width: 0;
+    }
+
+    .sticky-meta strong {
+      display: block;
+      color: var(--ink);
+      font-size: 13.5px;
+    }
+
+    .sticky-meta span {
+      color: var(--ink-muted);
+    }
+
+    .sticky-btn {
+      background: var(--forest);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13.5px;
+      padding: 10px 16px;
+      border-radius: 5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar-wrap">
+    <div class="topbar">
+      <div class="brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#1E3A34" stroke-width="1.4"/>
+          <path d="M5 13.5 Q 8.5 9, 12 13.5 T 19 13.5" stroke="#1E3A34" stroke-width="1.6" fill="none"/>
+          <circle cx="12" cy="8.5" r="1.6" fill="#9A7B4F"/>
+        </svg>
+        <span>NEU HONG KONG · A1 L3</span>
+      </div>
+      <a class="brand-link" href="#tuition">學費與方案</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 區塊 1：首屏 Hero -->
+    <section class="reveal visible" style="padding-top: 12px;">
+      <span class="pill">薩提亞冰山溝通 × 腦科學神經降頻｜美國 NGH 國際認證</span>
+      <h1 class="serif">道理都懂，壓力一來大腦卻瞬間當機——學會先為神經降頻，再重構內在冰山</h1>
+      <p>
+        結合 <strong>薩提亞系統轉化模式</strong> 與 <strong>美國 NGH 科學神經降頻技術</strong>，以「線上系統預習 ＋ Zoom 直播帶練 ＋ 香港 2 天面對面實操考核 ＋ 課後個案督導」完整 100 小時訓練，協助你掌握一套既能穩定自己、也能合規助人的 60 分鐘整合引導系統。
+      </p>
+
+      <div class="cta-stack">
+        <a class="btn-primary" href="https://wa.me/85263199314?text=%E4%BD%A0%E5%A5%BD%20Vince%EF%BC%8C%E6%88%91%E6%83%B3%E9%A0%90%E7%B4%84%E3%80%90A1%20%E8%96%A9%E6%8F%90%E4%BA%9E%20%C3%97%20NGH%20%E6%95%B4%E5%90%88%E8%AA%B2%E3%80%91%E6%96%B9%E5%90%91%E8%A9%95%E4%BC%B0%EF%BC%9A%0A1.%20%E7%9B%AE%E5%89%8D%E6%9C%80%E6%83%B3%E6%94%B9%E5%96%84%E7%9A%84%E5%9B%B0%E6%93%BE%E6%88%96%E5%AD%B8%E7%BF%92%E7%9B%AE%E6%A8%99%EF%BC%9A%0A2.%20%E5%82%BE%E5%90%91%E4%BA%86%E8%A7%A3%E7%9A%84%E7%8F%AD%E5%88%A5%EF%BC%88L2%20%E5%9B%9B%E9%80%B1%E9%99%AA%E8%B7%91%E7%87%9F%20%2F%20L3%20%E5%9C%8B%E9%9A%9B%E8%AA%8D%E8%AD%89%E7%8F%AD%EF%BC%89%EF%BC%9A%0A3.%20%E6%89%80%E5%9C%A8%E5%9C%B0%E5%8D%80%E8%88%87%E6%96%B9%E4%BE%BF%E8%A9%95%E4%BC%B0%E6%99%82%E6%AE%B5%EF%BC%9A">WhatsApp 預約方向評估 →</a>
+        <a class="btn-secondary" href="https://vince910.github.io/iceberg-test/" target="_blank" rel="noopener">先做 1 分鐘免費冰山盲點測試 →</a>
+      </div>
+      <div class="micro-note">每月開放名額有限｜零硬性推銷，先釐清最適合你的起步方案（L2 陪跑營或 L3 國際認證班）</div>
+
+      <div class="grid-3">
+        <div class="stat-box">
+          <div class="stat-val">100h</div>
+          <div class="stat-lbl">四塊透明拆解<br>對齊總會標準</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">2 天</div>
+          <div class="stat-lbl">香港面授實戰<br>真人督導考核</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">NGH</div>
+          <div class="stat-lbl">美國國際認證<br>附合規起跑包</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊 2：痛點共鳴 -->
+    <section class="reveal">
+      <span class="eyebrow">01 · CORE MECHANISM</span>
+      <h2 class="serif">為什麼學過很多心理學與溝通技巧，遇上高壓依然失靈</h2>
+      <p>
+        你或許也有過這樣的經驗：讀過不少心理書籍、上過溝通工作坊，平時分析他人處境頭頭是道，但只要遇上伴侶冷戰、上司臨時推翻方案，或是凌晨兩點躺在床上反覆內耗，所有道理瞬間派不上用場，胸口發緊、情緒隨即失控或陷入討好委屈。
+      </p>
+      <p>
+        這不是你意志力不夠，而是大腦正處於 <strong>High Beta（高頻警報）腦波狀態</strong>。當神經系統偵測到壓力與威脅時，理智思考的大門會暫時關閉；此時在表層意識硬講道理，只會引發更多防衛與內耗。
+      </p>
+
+      <div class="card" style="padding: 16px;">
+        <svg viewBox="0 0 360 112" width="100%" height="auto" fill="none" role="img" aria-label="High Beta 與 Alpha Theta 腦波頻率對比圖">
+          <text x="8" y="18" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600" fill="#9F2F2D">HIGH BETA (18-30 Hz)</text>
+          <text x="220" y="18" font-family="Noto Sans TC, sans-serif" font-size="8" fill="#9F2F2D">高頻警報・理智大門關閉</text>
+          <path d="M8 38 L18 25 L26 43 L34 24 L42 42 L50 26 L58 44 L66 24 L74 43 L82 25 L90 42 L98 26 L106 43 L114 25 L122 42 L130 26 L138 43 L146 25 L154 42 L162 26 L170 43 L178 24 L186 42 L194 26 L202 43 L210 27 L218 41 L226 26 L234 43 L242 25 L250 42 L258 26 L266 43 L274 25 L282 42 L290 27 L298 42 L306 26 L314 42 L322 27 L330 41 L348 34" stroke="#9F2F2D" stroke-width="1.4" stroke-linejoin="round"/>
+          <line x1="8" y1="56" x2="352" y2="56" stroke="#EAEAEA" stroke-width="1"/>
+          <text x="8" y="74" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600" fill="#1E3A34">ALPHA / THETA (4-12 Hz)</text>
+          <text x="216" y="74" font-family="Noto Sans TC, sans-serif" font-size="8" fill="#1E3A34">神經降頻・冰山重構開啟</text>
+          <path d="M8 94 Q 29 78, 50 94 T 92 94 T 134 94 T 176 94 T 218 94 T 260 94 T 302 94 T 348 94" stroke="#1E3A34" stroke-width="1.8" fill="none"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 區塊 3：希望與未來畫面 -->
+    <section class="reveal">
+      <span class="eyebrow">02 · THE SHIFT</span>
+      <h2 class="serif">三週與兩個月後的真實改變</h2>
+      <div class="card-subtle" style="border-left: 3px solid var(--gold);">
+        <p>
+          想像三週後的星期一早上：面對突如其來的工作要求或家人情緒，你的胸口不再瞬間緊繃。你能在幾分鐘內透過呼吸與穩態校準讓思緒回到平靜，溫柔而清晰地說出自己的底線；夜晚放下手機後，真正睡上一場安穩深沉的覺，不再靠硬撐渡日。
+        </p>
+        <p>
+          再想像完成 100 小時實戰與考核後的自己：你不再需要背誦僵硬的台詞，而是能穩穩坐在他人面前，透過聲音節奏與精準提問，陪對方在安全的空間裡鬆開長期緊繃的結，清楚看見自己接下來要走的方向。這不只是一紙國際證書，而是一套可以陪伴你與家人、甚至支持你開展第二專業的內在穩定系統。
+        </p>
+      </div>
+    </section>
+
+    <!-- 區塊 4：核心解方 -->
+    <section class="reveal">
+      <span class="eyebrow">03 · INTEGRATED SOLUTION</span>
+      <h2 class="serif">為什麼將「NGH 科學催眠」與「薩提亞冰山」合二為一</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 28%;">單學溝通理論</th>
+              <th style="width: 32%;">單學傳統催眠腳本</th>
+              <th style="width: 40%; color: var(--forest);">A1 整合系統（NGH × 薩提亞）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>在高壓防衛下硬講道理，容易卡在頭腦分析或超理智抗拒</td>
+              <td>身體雖然放鬆了，卻不清楚真正困住對方的核心卡點在哪裡</td>
+              <td><strong>NGH 科學降頻負責開門 ＋ 薩提亞冰山負責精準定位渴望</strong></td>
+            </tr>
+            <tr>
+              <td>學完知道許多概念，回到生活卻不知第一步如何下手</td>
+              <td>容易淪為「照稿唸腳本」，換一個個案情境便不知所措</td>
+              <td><strong>只磨透 1 套《60 分鐘標準整合流》，靈活應對真實變化</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 style="margin-top: 22px;">課堂核心交付：60 分鐘標準 5 步整合實戰流程</h3>
+      <div class="step-list">
+        <div class="step-item">
+          <span class="step-num">01</span>
+          <div><strong>穩態共振（Being）</strong>：運用鏡像神經元同步原理與 5 分鐘自我校準儀，先穩住引導者自身狀態。</div>
+        </div>
+        <div class="step-item">
+          <span class="step-num">02</span>
+          <div><strong>科學降頻（NGH）</strong>：透過結構化前談（Pre-talk）、敏感度測試與漸進呼吸誘導，安全進入 Alpha / Theta 專注放鬆狀態。</div>
+        </div>
+        <div class="step-item">
+          <span class="step-num">03</span>
+          <div><strong>冰山定位（Satir）</strong>：迅速辨識討好、指責、超理智、打岔四種高壓應對姿態，深入冰山六層找到核心渴望。</div>
+        </div>
+        <div class="step-item">
+          <span class="step-num">04</span>
+          <div><strong>潛意識改寫（Reframing）</strong>：在安全清醒的狀態下繞過防衛，針對恐懼、退縮、無意義感進行正向信念重構。</div>
+        </div>
+        <div class="step-item">
+          <span class="step-num">05</span>
+          <div><strong>正向落錨與喚醒（Anchoring）</strong>：建立可帶回日常的穩定錨點，平穩喚醒並完成標準個案紀錄。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊 5：5 大反套路承諾 -->
+    <section class="reveal">
+      <span class="eyebrow">04 · OUR PROMISES</span>
+      <h2 class="serif">與坊間培訓不同的「5 大反套路承諾」</h2>
+      <div class="card">
+        <div class="check-list" style="margin-top:0;">
+          <div class="check-row">
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:3px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#1E3A34" stroke-width="1.2" fill="#EDF3EC"/><path d="M4.5 8.2L6.9 10.6L11.5 5.6" stroke="#1E3A34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><strong>拒絕線下「朗讀大會」</strong>：理論概念全部系統化放進線上預習；香港線下 2 天工作坊 100% 用於真人互動校準、雙人實戰與卡關即時救場，絕不照稿唸書。</div>
+          </div>
+          <div class="check-row">
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:3px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#1E3A34" stroke-width="1.2" fill="#EDF3EC"/><path d="M4.5 8.2L6.9 10.6L11.5 5.6" stroke="#1E3A34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><strong>100% 科學去神祕化，零逼哭、零拉人頭</strong>：現代催眠全程清醒自主，絕不混入神祕主義或玄學渲染，不搞集體情緒催淚，更無任何義工層壓或拉人頭制度。</div>
+          </div>
+          <div class="check-row">
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:3px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#1E3A34" stroke-width="1.2" fill="#EDF3EC"/><path d="M4.5 8.2L6.9 10.6L11.5 5.6" stroke="#1E3A34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><strong>費用一價透明，無課堂高壓推銷</strong>：學費與美國 NGH 總會發證費白紙黑字列明，課堂內專心教好技術，絕不套娃推銷數萬元進階大師班。</div>
+          </div>
+          <div class="check-row">
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:3px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#1E3A34" stroke-width="1.2" fill="#EDF3EC"/><path d="M4.5 8.2L6.9 10.6L11.5 5.6" stroke="#1E3A34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><strong>講人話，並附贈合規接案起跑包</strong>：明言 NGH 屬於國際民間專業技能進修認證而非醫療執照；L3 直接附贈合規個人定位與首批個案啟動指引。</div>
+          </div>
+          <div class="check-row">
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:3px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#1E3A34" stroke-width="1.2" fill="#EDF3EC"/><path d="M4.5 8.2L6.9 10.6L11.5 5.6" stroke="#1E3A34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><strong>只磨透 1 套標準整合流，畢業設督導與復課機制</strong>：不硬塞雜亂無章的零碎技巧；結業後遇上實際個案問題仍有導師督導支持，不放生學員。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊 6：100 小時透明結構 -->
+    <section class="reveal">
+      <span class="eyebrow">05 · 100-HOUR TRANSPARENCY</span>
+      <h2 class="serif">100 小時透明結構與學習藍圖</h2>
+      <p>
+        嚴格按照 <strong>美國 NGH 官方最新版本標準（涵蓋全套 26 大核心教學單元）</strong> 授課，結合薩提亞二階腦波轉化實務，將完整 <strong>100 小時</strong> 訓練清晰拆解為四大區塊：
+      </p>
+
+      <div class="card" style="padding: 16px;">
+        <svg viewBox="0 0 360 54" width="100%" height="auto" fill="none" role="img" aria-label="100 小時四塊拆解比例圖">
+          <text x="4" y="15" font-family="JetBrains Mono, monospace" font-size="7.8" font-weight="600" fill="#191B1D">TOTAL: 100 HOURS (40 + 14 + 16 + 30)</text>
+          <rect x="4" y="22" width="140.8" height="12" rx="2" fill="#1E3A34"/>
+          <rect x="146.8" y="22" width="49.2" height="12" rx="2" fill="#4E7368"/>
+          <rect x="198" y="22" width="56.4" height="12" rx="2" fill="#9A7B4F"/>
+          <rect x="256.4" y="22" width="99.6" height="12" rx="2" fill="#C9B796"/>
+          <text x="4" y="46" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#1E3A34">40h 線上錄播自學</text>
+          <text x="136" y="46" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#4E7368">14h Zoom</text>
+          <text x="194" y="46" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#9A7B4F">16h 香港面授</text>
+          <text x="272" y="46" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#6F6E6A">30h 個案批改</text>
+        </svg>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <span class="eyebrow" style="color:var(--forest); margin-bottom:4px;">BLOCK 01 · 40 小時</span>
+          <h3>線上核心錄播與系統自學</h3>
+          <p style="font-size:14px; margin-top:6px;">8 大核心模組（M0–M7：神經降頻原理、薩提亞冰山定位、三大卡點拆解、60 分鐘整合 SOP、L3 專屬前談、敏感度測試、六級深度與醫療轉介紅線）＋ 官方教材精讀與音頻跟練。</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow" style="color:#4E7368; margin-bottom:4px;">BLOCK 02 · 14 小時</span>
+          <h3>線上 Zoom 真人帶練與互練</h3>
+          <p style="font-size:14px; margin-top:6px;">4 週導師直播實時帶領與真實案例 Q&amp;A（共 6 小時）＋ 課間學員雙人配對演練與同儕互評紀錄（共 8 小時）。</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow" style="color:var(--gold); margin-bottom:4px;">BLOCK 03 · 16 小時</span>
+          <h3>香港線下 2 天高密度實操考核</h3>
+          <p style="font-size:14px; margin-top:6px;">2 天 × 8 小時小班面授：聲音語速校準、Pre-talk 與敏感度測試互練、對話卡關救場示範、60 分鐘完整個案實戰督導、現場實操評核與認證筆試。</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow" style="color:var(--ink-muted); margin-bottom:4px;">BLOCK 04 · 30 小時</span>
+          <h3>課後真實個案實習與導師批改</h3>
+          <p style="font-size:14px; margin-top:6px;">完成指定真實練習個案並提交《NGH × 薩提亞標準個案紀錄表》與反思報告，由導師逐份書面督導回饋，並完成《合規個人定位與首批個案起跑包》。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊 7：適合 vs 不適合 -->
+    <section class="reveal">
+      <span class="eyebrow">06 · WHO IS IT FOR</span>
+      <h2 class="serif">這門課適合誰？又不適合誰？</h2>
+      <div class="grid-2">
+        <div class="card">
+          <span class="pill" style="margin-bottom:10px;">非常適合報讀的你</span>
+          <div class="check-list" style="margin-top:0;">
+            <div class="check-row"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:4px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#1E3A34" stroke-width="1.2" fill="#EDF3EC"/><path d="M4.5 8.2L6.9 10.6L11.5 5.6" stroke="#1E3A34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div>長期承受高壓的都市中產、管理層或創業者，想從神經與潛意識層面改善情緒內耗與休息品質</div></div>
+            <div class="check-row"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:4px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#1E3A34" stroke-width="1.2" fill="#EDF3EC"/><path d="M4.5 8.2L6.9 10.6L11.5 5.6" stroke="#1E3A34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div>輔導員、社工、教師、企業培訓師或人生教練，想增加一套高效且合規的引導工具</div></div>
+            <div class="check-row"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:4px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#1E3A34" stroke-width="1.2" fill="#EDF3EC"/><path d="M4.5 8.2L6.9 10.6L11.5 5.6" stroke="#1E3A34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div>希望在 AI 時代建立一門不可替代的「人際穩定與溝通引導」第二專長或斜槓專業</div></div>
+            <div class="check-row"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:4px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#1E3A34" stroke-width="1.2" fill="#EDF3EC"/><path d="M4.5 8.2L6.9 10.6L11.5 5.6" stroke="#1E3A34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div>認同科學理性與實操演練，願意按部就班完成線上預習、線下互練與個案紀錄的學習者</div></div>
+          </div>
+        </div>
+        <div class="card-subtle">
+          <span class="pill" style="background:var(--pastel-red-bg);color:var(--pastel-red-fg);border-color:#F4CACA;margin-bottom:10px;">暫時不建議報讀的情況</span>
+          <div class="check-list" style="margin-top:0;">
+            <div class="check-row"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:4px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#9F2F2D" stroke-width="1.2" fill="#FDEBEC"/><path d="M5.2 5.2L10.8 10.8M10.8 5.2L5.2 10.8" stroke="#9F2F2D" stroke-width="1.4" stroke-linecap="round"/></svg><div>期望透過神祕儀式、玄學感應或「一聽即改命」解決問題者</div></div>
+            <div class="check-row"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:4px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#9F2F2D" stroke-width="1.2" fill="#FDEBEC"/><path d="M5.2 5.2L10.8 10.8M10.8 5.2L5.2 10.8" stroke="#9F2F2D" stroke-width="1.4" stroke-linecap="round"/></svg><div>只想單純購買證書掛名、不願意參與雙人實操互練與課後個案練習者</div></div>
+            <div class="check-row"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex-shrink:0;margin-top:4px;"><rect x="1" y="1" width="14" height="14" rx="3" stroke="#9F2F2D" stroke-width="1.2" fill="#FDEBEC"/><path d="M5.2 5.2L10.8 10.8M10.8 5.2L5.2 10.8" stroke="#9F2F2D" stroke-width="1.4" stroke-linecap="round"/></svg><div>正在尋找針對特定嚴重精神疾患或醫療診斷的臨床替代方案者（應優先求診註冊專科醫生或臨床心理學家）</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊 8：導師介紹 -->
+    <section class="reveal">
+      <span class="eyebrow">07 · INSTRUCTOR</span>
+      <h2 class="serif">關於導師 Vince（CV 老師）</h2>
+      <div class="card" style="border-top: 3px solid var(--forest);">
+        <h3 style="margin-bottom: 10px;">專業資歷</h3>
+        <p style="font-size:14.5px; margin-bottom:6px;">• 美國 NGH（National Guild of Hypnotists）註冊催眠導師（Certified Instructor, CI）</p>
+        <p style="font-size:14.5px; margin-bottom:6px;">• <strong>歷時 3 年修習薩提亞專業班，並完成 Satir 宗師級導師 Monita Choi 弟子班考核</strong></p>
+        <p style="font-size:14.5px;">• 超過 10 年一線教學、工作坊帶領與一對一個案引導經驗</p>
+
+        <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;" />
+
+        <h3 style="margin-bottom: 8px;">為什麼將這兩套系統合在一起教</h3>
+        <p style="font-size:14.5px;">
+          過去在陪伴高壓都市人與學員的過程裡，我親歷過長期身心透支的重量，也看過太多朋友白天維持專業體面，夜晚卻獨自在焦慮與無力感裡反覆消耗。後來在十餘年的教學與實務中，我發現單靠頭腦分析，往往會被「理智裝甲」擋在門外；單靠放鬆引導，又容易缺少精準轉化生命渴望的地圖。當我把 <strong>薩提亞二階的「存在穩態與冰山轉化」</strong> 接上 <strong>NGH 科學催眠的「腦波降頻開門」</strong>，改變才第一次變得既溫柔又紮實。開辦這門班，就是想把這套走過真實低谷、經過十幾年驗證的整合方法，毫無保留地交到願意踏實練習的人手上。
+        </p>
+      </div>
+    </section>
+
+    <!-- 區塊 9：雙軌方案與學費 -->
+    <section id="tuition" class="reveal">
+      <span class="eyebrow">08 · TRANSPARENT TUITION</span>
+      <h2 class="serif">雙軌方案與一價透明學費表</h2>
+      <p>為照顧不同地區與學習目標的學員，本系列採取極簡透明的階梯設計，讓你可以先輕量體驗，或一步到位取得國際認證：</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <span class="pill pill-blue">新 L2 · 全球輕訓營（滿 5 人開班）</span>
+          <h3>《4 週薩提亞冰山 × 腦波降頻實戰陪跑營》</h3>
+          <div class="price-val" style="color:var(--ink);">創世早鳥 HK$3,600</div>
+          <div class="price-old">標準正價 HK$4,800（不發 NGH 執業認證）</div>
+          <div class="check-list" style="margin-top:0;">
+            <div class="check-row" style="font-size:13.8px;"><span>•</span><div>6 節精煉線上錄播（M0–M5）＋ 每週 1 次 60 分鐘 Zoom 真人帶練</div></div>
+            <div class="check-row" style="font-size:13.8px;"><span>•</span><div>2 條專屬降頻音頻 ＋ 4 張即用工具卡（含 20 句冰山提問手卡）</div></div>
+            <div class="check-row" style="font-size:13.8px;"><span>•</span><div><strong>日後可補差價無縫升讀 L3 認證班，免重聽基礎理論</strong></div></div>
+          </div>
+        </div>
+
+        <div class="card" style="border: 2px solid var(--forest);">
+          <span class="pill" style="background:var(--forest);color:#FFFFFF;border-color:var(--forest);">L3 主力認證班 · 100 小時</span>
+          <h3>《NGH 國際催眠 × 薩提亞整合實戰認證班》</h3>
+          <div class="price-val">創世早鳥 HK$10,800</div>
+          <div class="price-old">標準正價 HK$13,800 – HK$14,800</div>
+          <div class="check-list" style="margin-top:0;">
+            <div class="check-row" style="font-size:13.8px;"><span>•</span><div>涵蓋 L2 全部內容 ＋ L3 專屬前談／敏感度／安全紅線錄播（M6–M7）</div></div>
+            <div class="check-row" style="font-size:13.8px;"><span>•</span><div><strong>香港線下 2 天面對面考核（16h）＋ 個案實習批改（30h）＋ 合規起跑包</strong></div></div>
+            <div class="check-row" style="font-size:13.8px;"><span>•</span><div>獲頒美國 NGH 國際催眠師官方認證 ＋ NEU 整合實戰結業證書</div></div>
+            <div class="check-row" style="font-size:13.8px;"><span>•</span><div>另計美國 NGH 總會官方發證及首年會員費約 <strong>USD$105–$150</strong>（實報實銷）</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-subtle">
+        <p style="font-size:14px;"><strong>收款方式：</strong>香港地區支援 FPS 轉數快 / PayMe / 銀行轉帳；海外學員支援銀行電匯（不加收繁複平台手續費）。</p>
+        <p style="font-size:14px;"><strong>看課與講義：</strong>開班後配發專屬不公開（Unlisted）高畫質影片清單及 Google Drive 專屬講義資料夾，隨時重溫。</p>
+      </div>
+    </section>
+
+    <!-- 區塊 10：8 大 FAQ -->
+    <section class="reveal">
+      <span class="eyebrow">09 · FREQUENTLY ASKED QUESTIONS</span>
+      <h2 class="serif">常見問題（FAQ）</h2>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-btn" type="button" aria-expanded="true">
+            <span>Q1：催眠會不會像電影裡那樣失去意識、被人控制說出秘密？</span>
+            <span class="faq-icon">−</span>
+          </button>
+          <div class="faq-panel">完全不會。現代 NGH 科學催眠過程中，你全程處於清醒且自主的狀態，清楚知道周圍發生的事情，隨時可以自行睜開眼睛或中止體驗。它本質上是一套引導神經系統由高頻焦慮降頻至深度專注與放鬆的技術，沒有任何外力能控制你的意志。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <span>Q2：線上預習加線下 2 天面授的「混合班」，真的符合美國 NGH 100 小時認證要求嗎？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">完全符合。美國 NGH 總部訂明的標準是「100 小時總訓練量」，各地（包括香港、台灣、日本）的發證導師均已廣泛採用「線上理論預習 ＋ 直播互動 ＋ 實體集中考核 ＋ 課後個案報告」的混合模式。我們將總時數透明拆分為 40h 線上系統預習 ＋ 14h Zoom 直播與互練 ＋ 16h 香港線下實操考核 ＋ 30h 課後真實個案批改，讓你在線下 2 天把 100% 精力放在真人實戰與導師即時指導上。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <span>Q3：取得 NGH 國際認證後，在香港或海外可以合規接案嗎？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">可以，但必須嚴格遵守專業邊界。NGH 屬於美國歷史悠久的民間專業技能認證，適用於壓力管理、睡眠輔助、自信提升、目標專注、情緒溝通與個人成長支持等非醫療範疇。課程的 M6 與 M7 模組會完整教授《知情同意書》、專業倫理守則與明確轉介紅線，確保你安全、合規地開展諮詢或結合原有工作使用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <span>Q4：我沒有心理學或醫學背景，只是一般上班族或管理層，學得會嗎？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">完全可以。本課程設計的核心原則就是「講人話」與「結構化 SOP」。所有腦波概念與薩提亞冰山 6 層工具都已拆解為清楚的步驟圖表與中英雙語提問手卡，加上課前錄播可反覆觀看、Zoom 直播有導師帶領、線下有雙人互練修正，零基礎學員只要願意實練都能穩步掌握。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <span>Q5：學費以外還有沒有其他隱藏收費，或上課途中會不會被推銷更貴的大師班？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">沒有。除了學費本身及白紙黑字列明的美國 NGH 總會官方發證及首年會員費（約 USD$105–$150，按總會最新實價實報實銷）之外，沒有任何強制雜費、書本暴利或課堂內高壓推銷。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <span>Q6：坊間也有單獨教薩提亞或單獨教催眠的課，這門整合班最大的分別在哪裡？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">單學薩提亞容易遇到頭腦防衛強、習慣「講道理」的對象而陷入卡關；單學傳統催眠往往偏重套用現成腳本，缺乏深入人際關係與家庭系統的對話架構。將兩者合體後，你能先用 NGH 技術安全降頻打開大門，再用薩提亞精準看懂對方冰山底層的渴望，效率與深度遠勝單一工具。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <span>Q7：如果我身在海外或大灣區，時間未能配合當期香港線下 2 天，可以先學線上部分嗎？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">可以。你可以先報讀新 L2《4 週實戰陪跑營》（創世早鳥 HK$3,600），把 M0–M5 核心底座與 4 週 Zoom 直播帶練先學起來並立即在生活中使用；待安排好來港行程時，再補差價銜接後續來港的線下 2 天實操考核，彈性極高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <span>Q8：結業後如果真的開始做個案，忘記步驟或遇到卡關怎麼辦？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">這正是我們堅持「不放生學員」的原因。結業後你可保留線上錄播與講義作為長期參考庫，遇到真實個案難點亦可參與導師後續的督導與復課安排，在實際練習中持續打磨手感。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊 11：終極收口與合規聲明 -->
+    <section class="reveal">
+      <div class="card-forest">
+        <span class="eyebrow" style="color:#C9B796; margin-bottom:6px;">NEXT STEP · 零硬性推銷方向評估</span>
+        <h2 class="serif" style="color:#FFFFFF; margin-bottom:10px;">準備好踏出第一步了嗎？</h2>
+        <p style="color:#DDE6E3; font-size:14.5px; margin-bottom:16px;">
+          點擊下方按鈕與 Vince 進行簡短方向評估，我們不會硬性推銷，只會先協助你釐清現階段最適合 L2 四週陪跑營還是 L3 100 小時國際認證班。
+        </p>
+        <div class="cta-stack" style="margin-top:0;">
+          <a class="btn-primary" style="background:#FFFFFF; color:var(--forest);" href="https://wa.me/85263199314?text=%E4%BD%A0%E5%A5%BD%20Vince%EF%BC%8C%E6%88%91%E6%83%B3%E9%A0%90%E7%B4%84%E3%80%90A1%20%E8%96%A9%E6%8F%90%E4%BA%9E%20%C3%97%20NGH%20%E6%95%B4%E5%90%88%E8%AA%B2%E3%80%91%E6%96%B9%E5%90%91%E8%A9%95%E4%BC%B0%EF%BC%9A%0A1.%20%E7%9B%AE%E5%89%8D%E6%9C%80%E6%83%B3%E6%94%B9%E5%96%84%E7%9A%84%E5%9B%B0%E6%93%BE%E6%88%96%E5%AD%B8%E7%BF%92%E7%9B%AE%E6%A8%99%EF%BC%9A%0A2.%20%E5%82%BE%E5%90%91%E4%BA%86%E8%A7%A3%E7%9A%84%E7%8F%AD%E5%88%A5%EF%BC%88L2%20%E5%9B%9B%E9%80%B1%E9%99%AA%E8%B7%91%E7%87%9F%20%2F%20L3%20%E5%9C%8B%E9%9A%9B%E8%AA%8D%E8%AD%89%E7%8F%AD%EF%BC%89%EF%BC%9A%0A3.%20%E6%89%80%E5%9C%A8%E5%9C%B0%E5%8D%80%E8%88%87%E6%96%B9%E4%BE%BF%E8%A9%95%E4%BC%B0%E6%99%82%E6%AE%B5%EF%BC%9A">WhatsApp 預約方向評估 →</a>
+          <a class="btn-secondary" style="background:transparent; color:#FFFFFF; border-color:rgba(255,255,255,0.4);" href="https://vince910.github.io/iceberg-test/" target="_blank" rel="noopener">先做 1 分鐘免費冰山測試 →</a>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <strong>重要專業與合規聲明：</strong>美國 NGH（National Guild of Hypnotists）認證為美國民間專業行業協會頒發之國際技能進修認證，本課程及相關技術僅用於壓力管理、深度放鬆、睡眠品質輔助、情緒溝通及個人自我探索支援，不構成任何醫療診斷、醫療治療或心理疾病處方，亦不替代任何國家或地區之註冊西醫、中醫或臨床心理學家執業資格。凡涉及臨床精神或身體疾患之人士，均須按課堂所教之轉介機制尋求合格醫療專業人員協助。
+      </div>
+    </section>
+  </main>
+
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="sticky-meta">
+        <strong>A1 整合認證班（L2 / L3）</strong>
+        <span>早鳥 HK$3,600 起 · 香港＋線上混合</span>
+      </div>
+      <a class="sticky-btn" href="https://wa.me/85263199314?text=%E4%BD%A0%E5%A5%BD%20Vince%EF%BC%8C%E6%88%91%E6%83%B3%E9%A0%90%E7%B4%84%E3%80%90A1%20%E8%96%A9%E6%8F%90%E4%BA%9E%20%C3%97%20NGH%20%E6%95%B4%E5%90%88%E8%AA%B2%E3%80%91%E6%96%B9%E5%90%91%E8%A9%95%E4%BC%B0%EF%BC%9A%0A1.%20%E7%9B%AE%E5%89%8D%E6%9C%80%E6%83%B3%E6%94%B9%E5%96%84%E7%9A%84%E5%9B%B0%E6%93%BE%E6%88%96%E5%AD%B8%E7%BF%92%E7%9B%AE%E6%A8%99%EF%BC%9A%0A2.%20%E5%82%BE%E5%90%91%E4%BA%86%E8%A7%A3%E7%9A%84%E7%8F%AD%E5%88%A5%EF%BC%88L2%20%E5%9B%9B%E9%80%B1%E9%99%AA%E8%B7%91%E7%87%9F%20%2F%20L3%20%E5%9C%8B%E9%9A%9B%E8%AA%8D%E8%AD%89%E7%8F%AD%EF%BC%89%EF%BC%9A%0A3.%20%E6%89%80%E5%9C%A8%E5%9C%B0%E5%8D%80%E8%88%87%E6%96%B9%E4%BE%BF%E8%A9%95%E4%BC%B0%E6%99%82%E6%AE%B5%EF%BC%9A">WhatsApp 方向評估 →</a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var items = document.querySelectorAll('.faq-item');
+      items.forEach(function (item) {
+        var btn = item.querySelector('.faq-btn');
+        var icon = item.querySelector('.faq-icon');
+        btn.addEventListener('click', function () {
+          var isOpen = item.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          icon.textContent = isOpen ? '−' : '+';
+        });
+      });
+
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        reveals.forEach(function (el) { obs.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('visible'); });
+      }
+    })();
+  </script>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('embed') !== '1') return;
+
+      document.documentElement.classList.add('is-embed');
+      var st = document.createElement('style');
+      st.textContent = [
+        'html.is-embed .topbar-wrap, html.is-embed .sticky-bar { display: none !important; }',
+        'html.is-embed body { padding-bottom: 24px !important; }',
+        'html.is-embed body::before { position: absolute !important; }',
+        'html.is-embed .reveal { opacity: 1 !important; transform: none !important; }',
+        'html.is-embed main { padding-top: 22px !important; }',
+        '.embed-strip { max-width: 720px; margin: 14px auto 0; padding: 0 18px; display: flex; justify-content: flex-end; }',
+        '.embed-strip a { font-family: "JetBrains Mono", Consolas, monospace; font-size: 11.5px; color: #1E3A34; text-decoration: none; border: 1px solid #D2CFC7; padding: 5px 11px; border-radius: 999px; background: rgba(255,255,255,0.8); }'
+      ].join('\n');
+      document.head.appendChild(st);
+
+      function setupEmbed() {
+        document.querySelectorAll('.reveal').forEach(function (el) {
+          el.classList.add('visible');
+        });
+        document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+          if (!a.getAttribute('target')) {
+            a.setAttribute('target', '_blank');
+            a.setAttribute('rel', 'noopener noreferrer');
+          }
+        });
+        var main = document.querySelector('main');
+        if (main && !document.querySelector('.embed-strip')) {
+          var strip = document.createElement('div');
+          strip.className = 'embed-strip';
+          strip.innerHTML = '<a href="https://vince910.github.io/neu-l3-course/" target="_blank" rel="noopener noreferrer">全螢幕開啟課程專頁 ↗</a>';
+          main.parentNode.insertBefore(strip, main);
+        }
+
+        var lastH = 0;
+        function sendHeight(force) {
+          if (window.parent === window) return;
+          var target = main || document.body;
+          var bottom = target.getBoundingClientRect().bottom + window.scrollY;
+          var h = Math.max(400, Math.ceil(bottom + 24));
+          if (!force && Math.abs(h - lastH) < 2) return;
+          lastH = h;
+          window.parent.postMessage({ type: 'neu-embed-height', id: 'neu-l3-course', height: h }, '*');
+        }
+
+        sendHeight(true);
+        if ('ResizeObserver' in window && main) {
+          new ResizeObserver(function () { sendHeight(false); }).observe(main);
+        }
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(function () { sendHeight(true); });
+        }
+        document.addEventListener('click', function () {
+          setTimeout(function () { sendHeight(true); }, 80);
+          setTimeout(function () { sendHeight(true); }, 350);
+        });
+        window.addEventListener('resize', function () { sendHeight(true); });
+        window.addEventListener('load', function () { sendHeight(true); });
+        [300, 900, 1800].forEach(function (ms) {
+          setTimeout(function () { sendHeight(true); }, ms);
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', setupEmbed);
+      } else {
+        setupEmbed();
+      }
+    })();
+  </script>
+</body>
+</html>
